@@ -115,3 +115,11 @@ Este repositorio contiene la solución a los dos problemas del laboratorio:
    open "lab_3 (1).pdf"   # macOS/Linux
    start "lab_3 (1).pdf"  # Windows
    ```
+
+---
+
+### Video de ejecución
+
+Se grabó un video demostrando la ejecución del Problema_1, mostrando paso a paso la simplificación, conversión y generación de los árboles sintácticos. Puedes verlo aquí:
+https://youtu.be/NmuXduAs3To
+
